@@ -17,3 +17,6 @@ dist
 
 # npm pack output
 *.tgz
+
+# ASO assets (kept local)
+aso/
